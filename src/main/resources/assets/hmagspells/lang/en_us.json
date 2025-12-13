@@ -1,0 +1,33 @@
+{
+  "item_group.hmagspells": "HMaG Spells",
+
+
+  "entity.hmagspells.summoned_jiangshi": "Summoned Jiangshi",
+  "entity.hmagspells.summoned_jack_frost": "Summoned Jack Frost",
+  "entity.hmagspells.summoned_alraune": "Summoned Alraune",
+
+  "entity.hmagspells.new_poison_arrow": "Poison Arrow",
+  "entity.hmagspells.new_poison_cloud": "Poison Cloud",
+  "entity.hmagspells.new_acid_orb": "Acid Orb",
+  "entity.hmagspells.jack_frost_hard_snowball_entity": "Hard Snowball",
+  "entity.hmagspells.alraune_poison_seed_entity": "Poison Seed",
+
+  "effect.hmagspells.summon_jiangshi_timer": "Summoned Jiangshi",
+  "effect.hmagspells.summon_jack_frost_timer": "Summoned Jack Frost",
+  "effect.hmagspells.summon_alraune_timer": "Summoned Alraune",
+
+  "spell.hmagspells.summon_jiangshi": "Summon Jiangshi",
+  "spell.hmagspells.summon_jack_frost": "Summon Jack Frost",
+  "spell.hmagspells.summon_alraune": "Summon Alraune",
+
+  "spell.hmagspells.summon_jiangshi.guide": "Summon Jiangshi(s) to fight for you.",
+  "spell.hmagspells.summon_jack_frost.guide": "Summon Jack Frost to fight for you.",
+  "spell.hmagspells.summon_alraune.guide": "Summon Alraune(s) to fight for you.",
+
+  "death.attack.hmagspells.summon_jiangshi": "%1$s had their yang energy drained by %2$s.",
+  "death.attack.hmagspells.summon_jack_frost": "%1$s was turned into an ice sculpture by %2$s.",
+  "death.attack.hmagspells.summon_alraune": "%1$s was turned into flower fertilizer by %2$s.",
+
+  "ui.hmagspells.extra_health": "%d Extra Health",
+  "ui.hmagspells.extra_damage": "%d Extra Attack Damage"
+}
