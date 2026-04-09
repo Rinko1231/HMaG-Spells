@@ -1,0 +1,32 @@
+{
+  "item_group.hmagspells": "敌对生物和女孩：法术",
+
+  "entity.hmagspells.summoned_jiangshi": "被召唤的跳尸",
+  "entity.hmagspells.summoned_jack_frost": "被召唤的冰霜女巫",
+  "entity.hmagspells.summoned_alraune": "被召唤的花精灵",
+
+  "entity.hmagspells.new_poison_arrow": "毒箭",
+  "entity.hmagspells.new_poison_cloud": "毒云",
+  "entity.hmagspells.new_acid_orb": "蚀酸球",
+  "entity.hmagspells.jack_frost_hard_snowball_entity": "硬质雪球",
+  "entity.hmagspells.alraune_poison_seed_entity": "剧毒之种",
+
+  "effect.hmagspells.summon_jiangshi_timer": "已召唤跳尸",
+  "effect.hmagspells.summon_jack_frost_timer": "已召唤冰霜女巫",
+  "effect.hmagspells.summon_alraune_timer": "已召唤花精灵",
+
+  "spell.hmagspells.summon_jiangshi": "御尸术",
+  "spell.hmagspells.summon_jack_frost": "美丽冻人",
+  "spell.hmagspells.summon_alraune": "召唤花精灵",
+
+  "spell.hmagspells.summon_jiangshi.guide": "召唤出跳尸（中式僵尸）来为你作战。",
+  "spell.hmagspells.summon_jack_frost.guide": "召唤出冰霜女巫来为你作战。",
+  "spell.hmagspells.summon_alraune.guide": "召唤出花精灵来为你作战。",
+
+  "death.attack.hmagspells.summon_jiangshi": "%1$s被%2$s吸干了阳气。",
+  "death.attack.hmagspells.summon_jack_frost": "%1$s被%2$s做成了冰雕。",
+  "death.attack.hmagspells.summon_alraune": "%1$s被%2$s做成了花肥。",
+
+  "ui.hmagspells.extra_health": "额外生命值：%d",
+  "ui.hmagspells.extra_damage": "额外攻击力：%d"
+}
